@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Logistick form</title>
+    <link rel="stylesheet" href="./Assest/css/form.css">
+    <link rel="stylesheet" href="./common/common.css">
+    <script src="https://kit.fontawesome.com/5cc3c10309.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="navbar-container">
+
+            <!-- Logo -->
+            <div class="logo">
+                <a href="./index.html">
+                    <img src="./Assest/Images/logistics/logisticklogo.png" alt="Logo">
+                </a>
+
+            </div>
+
+            <!-- Hamburger -->
+            <div id="hamburger" class="hamburger">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </div>
+
+
+        <nav id="nav-menu" class="nav-menu">
+            <div class="container">
+                <div class="navcontainer">
+                    <div class="nav-header">
+
+                        <div class="menu-logo">
+                            <a href="./index.html">
+                                <img src="./Assest/Images/logistics/logisticklogo.png" alt="Logo">
+                            </a>
+
+                        </div>
+
+                        <div id="close-btn" class="close-btn">
+                            <i class="fa-solid fa-xmark"></i>
+                        </div>
+                    </div>
+
+                    <ul class="navlist">
+                        <li><a href="./index.html">Home</a></li>
+                        <li><a href="./service.html">Services</a></li>
+                        <li><a href="./aboutUs.html">About</a></li>
+                        <li><a href="./contact.html">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+
+        </nav>
+    </header>
+
+
+
+    <section class="logistick-form">
+        <div class="container">
+
+            <form action="./form.php" method="post">
+
+                <div class="formTable">
+
+                    <div class="mode">
+                        <label for="#">Shipping mode*</label>
+                        <select name="shipping" id="shippingmode">
+                            <option value="select">Please Select</option>
+                            <option value="Select1">select1</option>
+                            <option value="Select2">select2</option>
+                            <option value="Select3">select3</option>
+                        </select>
+                    </div>
+
+                    <div class="departure">
+                        <div class="departuretype">
+                            <label for="#">Departure country*</label>
+                            <select name="departurec" id="departureselect">
+                                <option value="select">Please Select</option>
+                                <option value="Select1">select1</option>
+                                <option value="Select2">select2</option>
+                                <option value="Select3">select3</option>
+                            </select>
+                        </div>
+
+                        <div class="departuretype">
+                            <label for="#">Departure district</label>
+                            <input type="text" name="departured" placeholder="Type city or district" required>
+                        </div>
+
+                        <div class="departuretype">
+                            <label for="#">Departure type*</label>
+                            <select name="departuret" id="departureselect">
+                                <option value="select">Please Select</option>
+                                <option value="Select1">select1</option>
+                                <option value="Select2">select2</option>
+                                <option value="Select3">select3</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="arrival">
+                        <div class="Arrivaltype">
+                            <label for="#">Arrival country*</label>
+                            <select name="arrivalc" id="arrivalselect">
+                                <option value="select">Please Select</option>
+                                <option value="Select1">select1</option>
+                                <option value="Select2">select2</option>
+                                <option value="Select3">select3</option>
+                            </select>
+                        </div>
+
+                        <div class="Arrivaltype">
+                            <label for="#">Arrival district</label>
+                            <input type="text" name="arrivald" placeholder="Type city or district" required>
+                        </div>
+
+                        <div class="Arrivaltype">
+                            <label for="#">Arrival type*</label>
+                            <select name="arrivalt" id="arrivalselect">
+                                <option value="select">Please Select</option>
+                                <option value="Select1">select1</option>
+                                <option value="Select2">select2</option>
+                                <option value="Select3">select3</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="product">
+                        <div class="cargolist" id="arrivaldate">
+                            <label for="#">Select arrival date*</label>
+                            <input type="date" name="date" id="date">
+                        </div>
+
+                        <div class="cargolist" id="cargoselect">
+                            <label for="#">What is the cargo / product?*</label>
+                            <input type="text" name="product" placeholder="Describe the cargo" required>
+                        </div>
+                    </div>
+
+                    <div class="cargo">
+                        <div class="cargotype">
+                            <label for="#">How is your cargo packed*</label>
+                            <select name="cpacked" id="cpacked">
+                                <option value="select">Please Select</option>
+                                <option value="Select1">select1</option>
+                                <option value="Select2">select2</option>
+                                <option value="Select3">select3</option>
+                            </select>
+                        </div>
+
+                        <div class="cargotype">
+                            <label for="#">Incoterms</label>
+                            <select name="incoterms" id="incoterms">
+                                <option value="select">Unknown</option>
+                                <option value="Select1">select1</option>
+                                <option value="Select2">select2</option>
+                                <option value="Select3">select3</option>
+                            </select>
+                        </div>
+
+                        <div class="cargotype">
+                            <label for="#">Quantity</label>
+                            <input type="text" name="quantity" placeholder="Type quantity">
+                        </div>
+                    </div>
+
+                    <div class="specification">
+
+                        <div class="measurment" name="weight" id="weight">
+                            <label for="weight">Weight*</label>
+                            <div class="weightbox">
+                                <input type="text" name="weight" placeholder="Weight">
+                                <select name="kilos" id="kilos">
+                                    <option value="Kilos">Kilos</option>
+                                    <option value="gram">gram</option>
+                                    <option value="milligram">milligram</option>
+                                    <option value="kg">kg</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="measurment" id="dimension">
+
+                            <label for="dimension">Dimension L x W x H</label>
+                            <div class="dimensioninput">
+                                <input type="text" name="length" placeholder="Length" class="small-input one">
+                                <input type="text" name="width" placeholder="Width" class="small-input two">
+                                <input type="text" name="height" placeholder="Height" class="small-input three">
+
+                                <select name="cms" id="cms">
+                                    <option value="cms">cms</option>
+                                    <option value="m">m</option>
+                                    <option value="mm">mm</option>
+                                    <option value="in">in</option>
+                                    <option value="ft">ft</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="items">
+                        <label>Additional Items</label>
+                        <div class="checkboxitems">
+                            <label><input type="checkbox" value="Yes" name="stackable">Stackable?</label>
+                            <label><input type="checkbox" value="Yes" name="hazardous">Hazardous?</label>
+                            <label><input type="checkbox" value="Yes" name="insurance">Cargo Insurance?</label>
+                        </div>
+                    </div>
+
+                    <div class="additional-notes">
+                        <label for="notes">Additional notes</label>
+                        <textarea name="notes" id="notes"></textarea>
+                    </div>
+
+                    <p class="note"><strong>Please note:</strong><span> your contact details will be automatically added
+                            to the
+                            request when you submit.</span>
+                    </p>
+
+                    <div class="submit-btn">
+                        <button>SUBMIT QUOTE REQUEST</button>
+                    </div>
+                </div>
+            </form>
+        </div>
+    </section>
+
+
+    <!-- footer -->
+    <section class="footer">
+        <div class="container">
+
+            <div class="footercontainer">
+                <div class="footerleft">
+                    <div class="logo">
+                        <a href="./index.html">
+                            <img src="./Assest/Images/logistics/logisticklogo.png" alt="">
+                        </a>
+
+                    </div>
+                    <p>Lorem ipsum dolor sit amet, consect etur adi pisicing elit sed do eiusmod tempor incidunt
+                    </p>
+
+                    <div class="socialicon">
+                        <ul>
+                            <li>
+                                <a href="./index.html">
+                                    <i class="fa-brands fa-facebook"></i>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="./index.html">
+                                    <i class="fa-brands fa-whatsapp"></i>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="./index.html">
+                                    <i class="fa-brands fa-youtube"></i>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="footercolumn">
+                    <h3>Quick Links</h3>
+
+                    <ul>
+                        <li><a href="./aboutUs.html">About Us</a></li>
+                        <li><a href="./contact.html">Bank Account Information</a></li>
+                        <li><a href="./index.html">Conditions of Carriage</a></li>
+                        <li><a href="./aboutUs.html">Vision and Mission</a></li>
+                        <li><a href="./contact.html">Privacy Policy </a></li>
+                    </ul>
+                </div>
+
+                <div class="footerright">
+                    <h3>Information</h3>
+                    <ul>
+                        <li>
+                            <div class="phone-icon">
+                                <i class="fa-solid fa-phone"></i>
+                            </div>
+
+                            <div class="phone">
+                                <a href="tel:+91-8828711514">
+                                    <p>+91-8828711514</p>
+                                </a>
+                                <a href="tel:+91-7039031415">
+                                    <p>+91-7039031415</p>
+                                </a>
+                            </div>
+                        </li>
+
+                        <li>
+                            <div class="mail_icon">
+                                <i class="fa-solid fa-envelope"></i>
+                            </div>
+
+                            <div class="mail">
+                                <a href="mailto:nexusservices001@gmail.com">
+                                    <p>nexusservices001@gmail.com </p>
+                                </a>
+                                <a href="mailto:info.nexusservices001@gmail.com">
+                                    <p>info.nexusservices001@gmail.com</p>
+                                </a>
+                            </div>
+
+                        </li>
+
+                        <li>
+                            <div class="location-icon">
+                                <i class="fa-solid fa-location-dot"></i>
+                            </div>
+                            <div class="location">
+
+                                    <Address> Office No: B-504, 5th Floor, Kukreja Centre Premises CHS Ltd, Sector-11,
+                                        CBD
+                                        Belapur,
+                                        Navi
+                                        Mumbai,Thane, Maharashtra-400614</Address>
+                              
+                            </div>
+                        </li>
+                    </ul>
+
+
+                </div>
+            </div>
+
+            <div class="footerbottom">
+                <p>Copyright <a href="./index.html"> Nexus Services </a> | All Right Reserved</p>
+            </div>
+        </div>
+    </section>
+
+
+    <script>
+        const hamburger = document.getElementById("hamburger");
+        const navMenu = document.getElementById("nav-menu");
+        const closeBtn = document.getElementById("close-btn");
+
+        hamburger.addEventListener("click", () => {
+            navMenu.classList.add("show");
+        });
+
+        closeBtn.addEventListener("click", () => {
+            navMenu.classList.remove("show");
+        });
+
+    </script>
+</body>
+
+</html>

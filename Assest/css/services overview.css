@@ -1,0 +1,283 @@
+.service-home {
+    background-image: url(../Images/logistics/service\ bg.svg);
+    background-position: center;
+    background-size: cover;
+    display: flex;
+    text-align: center;
+    align-items: center;
+    min-height: 441px;
+    overflow: hidden;
+    position: relative;
+}
+
+.homecontent h1 {
+    position: relative;
+    font-family: 'LeagueGothic-Regular';
+    font-size: 50px;
+    line-height: 51px;
+    color: #ffffff;
+    margin-bottom: 15px;
+    letter-spacing: 2px;
+}
+
+
+.homecontent ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 5px;
+}
+
+.homecontent a {
+    position: relative;
+    font-family: 'Lato-Regular';
+    font-size: 20px;
+    font-weight: bold;
+    line-height: 21px;
+    color: #ffffff;
+    text-decoration: none;
+}
+
+.homecontent a:hover {
+    color: #6569cd;
+}
+
+.homecontent a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 0;
+    height: 2px;
+    background-color: #6569cd;
+    transition: 0.3s ease;
+}
+
+.homecontent a:hover::after {
+    width: 100%;
+}
+
+.homecontent li {
+    position: relative;
+    font-family: 'Lato-Regular';
+    font-size: 20px;
+    line-height: 21px;
+    color: #ffffff;
+    text-decoration: none;
+}
+
+
+/* servicesabout */
+
+.servicesabout {
+    padding: 60px 0;
+    /* overflow: hidden; */
+    position: relative;
+}
+
+.servicecontainer {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.servicesleft {
+    display: flex;
+    flex-direction: column;
+    width: 60%;
+    margin-right: 50px;
+}
+
+.servicesleft .servicecontent {
+    margin-top: 30px;
+}
+
+.servicecontent .top h2,
+.servicecontent .bottom h2 {
+    font-family: 'LeagueGothic-Regular';
+    font-size: 50px;
+    line-height: 46px;
+    margin-bottom: 30px;
+    color: #000000;
+    letter-spacing: 2px;
+}
+
+.servicecontent .top p,
+.servicecontent .bottom p {
+    font-family: 'Lato-Regular';
+    font-size: 18px;
+    line-height: 32px;
+    color: #000000;
+    margin-bottom: 60px;
+}
+
+/* servicesright */
+
+.servicesright {
+    width: 40%;
+    position: sticky;
+    top: 0;
+}
+
+.serviceslist-content {
+    background-color: #251e44;
+    padding: 30px;
+}
+
+.serviceslist-content h2 {
+    background-color: #ffffff;
+    color: #000000;
+    padding: 15px;
+    font-family: 'Lato-Semibold';
+    font-size: 28px;
+    line-height: 20px;
+    margin-bottom: 50px;
+    outline: none;
+    border: none;
+}
+
+.product {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+    padding: 30px;
+    transition: background-color 0.3s ease;
+}
+
+.product:hover {
+    background-color: rgba(217, 217, 217, 30%);
+}
+
+.product h3 {
+    font-family: 'Lato-Semibold';
+    font-size: 18px;
+    line-height: 22px;
+    color: #ffffff;
+}
+
+.product .btn,
+.product-focus .btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* responsive */
+
+@media only screen and (max-width: 991px) {
+
+    /* servicesabout */
+
+    .servicesabout {
+        padding: 40px 0;
+    }
+
+    .servicesleft {
+        width: 50%;
+    }
+
+    .servicecontent .top h2,
+    .servicecontent .bottom h2 {
+        font-size: 40px;
+        line-height: 40px;
+        margin-bottom: 20px;
+
+    }
+
+    .servicecontent .top p,
+    .servicecontent .bottom p {
+        font-size: 16px;
+        line-height: 28px;
+        margin-bottom: 40px;
+    }
+
+
+    .servicesright {
+        width: 50%;
+    }
+
+    .serviceslist-content h2 {
+        font-size: 26px;
+        line-height: 18px;
+        margin-bottom: 30px;
+    }
+
+    .product {
+        padding: 15px;
+    }
+
+    .product h3 {
+        font-size: 16px;
+        line-height: 20px;
+    }
+}
+
+
+@media only screen and (max-width: 767px) {
+    .service-home {
+        min-height: 350px;
+    }
+
+    .homecontent h1 {
+        font-size: 40px;
+        line-height: 45px;
+        margin-bottom: 5px;
+    }
+
+    .homecontent a,
+    .homecontent li {
+        font-size: 16px;
+        line-height: 18px;
+    }
+
+    /* servicesabout */
+
+    .servicesabout {
+        padding: 30px 0;
+    }
+
+    .servicecontainer {
+        flex-direction: column;
+    }
+
+    .servicesleft {
+        width: 100%;
+        margin-right: 0;
+    }
+
+    .servicecontent .top h2,
+    .servicecontent .bottom h2 {
+        font-size: 40px;
+        line-height: 30px;
+    }
+
+    .servicecontent .top p,
+    .servicecontent .bottom p {
+        font-size: 14px;
+        line-height: 28px;
+    }
+
+    /* servicesright */
+
+    .servicesright {
+        width: 100%;
+        position: relative;
+        top: unset;
+    }
+
+    .serviceslist-content h2 {
+        font-size: 22px;
+        line-height: 16px;
+        margin-bottom: 20px;
+        padding: 12px;
+    }
+
+    .product {
+        padding: 15px 0;
+    }
+
+    .product h3 {
+        font-size: 14px;
+        line-height: 18px;
+    }
+}
